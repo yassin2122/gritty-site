@@ -1,0 +1,61 @@
+/* Colours follow mobile/lib/core/theme/app_colors.dart: black, cherry for the main action, gold for highlights. */
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(inter-400.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(inter-600.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 800; font-display: swap; src: url(inter-800.woff2) format("woff2"); }
+:root { color-scheme: dark; --card: #1c1c1d; --line: #ffffff1f; --text: #f2f2f2; --body: #c6c5c3; --muted: #a9a6a3; --gold: #e9c983; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #000; color: var(--body); font: 400 17px/1.6 -apple-system, "SF Pro Text", Inter, system-ui, sans-serif; }
+.glow { background: radial-gradient(70rem 34rem at 88% -12rem, #6e1a2e 0, #2a0711 45%, transparent 72%) no-repeat; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--gold); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 6px; }
+h1, h2, h3 { color: var(--text); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+img { display: block; max-width: 100%; height: auto; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding-block: 20px; }
+.mark { color: #fff; font-weight: 800; font-style: italic; font-size: 24px; letter-spacing: .01em; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
+nav a { color: var(--body); font-size: 15px; padding: 10px 0; text-decoration: none; }
+nav a[aria-current] { color: var(--gold); }
+
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding-block: 48px 104px; }
+.hero h1 { font-size: clamp(33px, 4.7vw, 58px); font-weight: 800; letter-spacing: -.04em; line-height: 1.08; margin: 0 0 24px; }
+.hero h1 span { display: block; }
+.hero .screen { justify-self: center; }
+.hero p { font-size: 20px; line-height: 1.5; max-width: 32ch; margin: 0 0 24px; }
+.soon { color: var(--gold); font-weight: 600; }
+.screen { border-radius: 36px; border: 1px solid var(--line); width: 290px; }
+
+.part { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding-block: 72px; border-top: 1px solid var(--line); }
+.part .crop { height: 480px; overflow: hidden; justify-self: center; border-radius: 36px 36px 0 0; mask-image: linear-gradient(#000 72%, transparent); }
+.part h2 { font-size: clamp(30px, 4vw, 44px); margin: 0 0 16px; }
+.part p { max-width: 44ch; margin: 0 0 14px; }
+.plain { padding-block: 72px; border-top: 1px solid var(--line); }
+.plain h2 { font-size: 30px; margin: 0 0 16px; }
+.plain p { max-width: 62ch; }
+
+.doc { max-width: 760px; padding-block: 40px 88px; }
+.doc h1 { font-size: clamp(34px, 6vw, 48px); margin: 0 0 12px; }
+.doc h2 { font-size: 24px; margin: 48px 0 12px; }
+.doc h3 { font-size: 18px; margin: 28px 0 8px; }
+.doc li { margin-block: 6px; }
+.doc strong { color: var(--text); font-weight: 600; }
+.lead { font-size: 19px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--text); font-weight: 600; }
+.button { display: inline-block; background: #4f0519; border: 1px solid #c0485f; color: #fff; font-weight: 600; padding: 13px 26px; border-radius: 999px; text-decoration: none; transition: transform 140ms cubic-bezier(.23, 1, .32, 1); }
+.button:active { transform: scale(.97); }
+
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+footer .wrap { padding-block: 32px 48px; }
+footer p { margin: 8px 0 0; }
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; padding-block: 24px 88px; gap: 40px; }
+  .part { grid-template-columns: 1fr; gap: 36px; padding-block: 56px; }
+  .part .crop { order: 2; height: 400px; }
+}
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }
