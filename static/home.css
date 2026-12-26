@@ -3,7 +3,7 @@
 @property --acc { syntax: "<color>"; inherits: true; initial-value: #dcb44b; }
 @property --deep { syntax: "<color>"; inherits: true; initial-value: #4f0519; }
 :root { --out: cubic-bezier(.23, 1, .32, 1); --inout: cubic-bezier(.77, 0, .175, 1); --cherry: #4f0519; --rim: #c0485f; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 90px; }
 body { overflow-x: clip; font-family: Inter, system-ui, sans-serif; }
 main section { position: relative; }
 main .wrap { max-width: 1200px; padding-inline: max(24px, 4vw); }
